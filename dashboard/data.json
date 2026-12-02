@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-02T02:07:13.335Z",
+  "updatedAt": "2026-12-02T05:08:08.030Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1325.83,
-      "change": -2.550000000000182,
-      "changePercent": -0.19196314307654297,
-      "marketTime": "2026-12-02T02:07:11.000Z"
+      "price": 1325.12,
+      "change": -3.2600000000002183,
+      "changePercent": -0.2454117044821676,
+      "marketTime": "2026-12-02T05:07:59.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
       "unit": "원",
       "digits": 2,
-      "price": 822.1,
-      "change": -1.8000000000000682,
-      "changePercent": -0.2184731156693856,
-      "marketTime": "2026-12-02T02:06:30.000Z"
+      "price": 822.8999999999999,
+      "change": -1.0000000000002274,
+      "changePercent": -0.12137395314968168,
+      "marketTime": "2026-12-02T05:06:33.000Z"
     },
     "kospi": {
       "name": "코스피",
       "unit": "",
       "digits": 2,
-      "price": 5424.21,
-      "change": 139.6300000000001,
-      "changePercent": 2.6422156538457195,
-      "marketTime": "2026-12-02T01:47:10.000Z"
+      "price": 5351.32,
+      "change": 66.73999999999978,
+      "changePercent": 1.262919664382028,
+      "marketTime": "2026-12-02T04:48:00.000Z"
     },
     "kosdaq": {
       "name": "코스닥",
       "unit": "",
       "digits": 2,
-      "price": 741.43,
-      "change": 9.709999999999923,
-      "changePercent": 1.3270103318209043,
-      "marketTime": "2026-12-02T01:47:10.000Z"
+      "price": 736.6,
+      "change": 0.05000000000006821,
+      "changePercent": 0.006788405403579963,
+      "marketTime": "2026-12-02T04:48:00.000Z"
     },
     "nasdaq": {
       "name": "나스닥",
@@ -51,8 +51,8 @@
       "unit": "",
       "digits": 2,
       "price": 50935.33,
-      "change": 111.59999999999854,
-      "changePercent": 0.21958246669419684,
+      "change": 111.63000000000466,
+      "changePercent": 0.21964162388807715,
       "marketTime": "2026-12-01T21:50:31.000Z"
     }
   }
