@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:57:56.639Z",
+  "updatedAt": "2026-12-05T01:28:16.112Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
@@ -33,8 +33,8 @@
       "unit": "",
       "digits": 2,
       "price": 711.39,
-      "change": -20.81000000000006,
-      "changePercent": -2.842119639442783,
+      "change": -44.74000000000001,
+      "changePercent": -5.916971949267984,
       "marketTime": "2026-12-04T11:05:40.000Z"
     },
     "nasdaq": {
