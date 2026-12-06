@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T14:07:22.383Z",
+  "updatedAt": "2026-12-06T15:52:01.728Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1322.7,
-      "change": 5.180000000000064,
-      "changePercent": 0.393162912137961,
-      "marketTime": "2026-12-06T03:30:38.000Z"
+      "price": 1318.08,
+      "change": 0.5599999999999454,
+      "changePercent": 0.04250409860950463,
+      "marketTime": "2026-12-06T14:59:23.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
