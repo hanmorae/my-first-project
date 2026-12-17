@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-16T23:37:53.319Z",
+  "updatedAt": "2026-12-17T00:59:01.547Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1354.67,
-      "change": 14.650000000000091,
-      "changePercent": 1.0932672646676984,
-      "marketTime": "2026-12-16T23:37:51.000Z"
+      "price": 1352.68,
+      "change": -1.9199999999998454,
+      "changePercent": -0.141739258821781,
+      "marketTime": "2026-12-17T00:59:00.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
       "unit": "원",
       "digits": 2,
-      "price": 833.3000000000001,
-      "change": 7.300000000000068,
-      "changePercent": 0.8837772397094514,
-      "marketTime": "2026-12-16T23:35:42.000Z"
+      "price": 833.0999999999999,
+      "change": -0.10000000000013642,
+      "changePercent": -0.012001920307265532,
+      "marketTime": "2026-12-17T00:55:44.000Z"
     },
     "kospi": {
       "name": "코스피",
       "unit": "",
       "digits": 2,
-      "price": 5039.69,
-      "change": 29.649999999999636,
-      "changePercent": 0.5918116422224101,
-      "marketTime": "2026-12-16T11:05:40.000Z"
+      "price": 5120.94,
+      "change": 81.25,
+      "changePercent": 1.6122023378422088,
+      "marketTime": "2026-12-17T00:38:50.000Z"
     },
     "kosdaq": {
       "name": "코스닥",
       "unit": "",
       "digits": 2,
-      "price": 732.52,
-      "change": -1.6499999999999773,
-      "changePercent": -0.22474358799732724,
-      "marketTime": "2026-12-16T11:05:40.000Z"
+      "price": 737.22,
+      "change": 4.7000000000000455,
+      "changePercent": 0.6416207066018738,
+      "marketTime": "2026-12-17T00:39:00.000Z"
     },
     "nasdaq": {
       "name": "나스닥",
@@ -51,8 +51,8 @@
       "unit": "",
       "digits": 2,
       "price": 47916.42,
-      "change": 202.90999999999622,
-      "changePercent": 0.4252673928201807,
+      "change": -583.1800000000003,
+      "changePercent": -1.2024429067456233,
       "marketTime": "2026-12-16T21:36:46.000Z"
     }
   }
