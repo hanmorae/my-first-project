@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-18T02:50:05.301Z",
+  "updatedAt": "2026-12-18T03:49:33.384Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1342.07,
-      "change": 2.2100000000000364,
-      "changePercent": 0.1649426059439073,
-      "marketTime": "2026-12-18T02:50:04.000Z"
+      "price": 1343.45,
+      "change": 3.5900000000001455,
+      "changePercent": 0.267938441329702,
+      "marketTime": "2026-12-18T03:49:29.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
       "unit": "원",
       "digits": 2,
-      "price": 830.8,
-      "change": 3.2999999999999545,
-      "changePercent": 0.398791540785493,
-      "marketTime": "2026-12-18T02:45:45.000Z"
+      "price": 831.8,
+      "change": 4.2999999999999545,
+      "changePercent": 0.5196374622356441,
+      "marketTime": "2026-12-18T03:45:41.000Z"
     },
     "kospi": {
       "name": "코스피",
       "unit": "",
       "digits": 2,
-      "price": 5164.63,
-      "change": 10.970000000000255,
-      "changePercent": 0.21285843458823933,
-      "marketTime": "2026-12-18T02:30:00.000Z"
+      "price": 5169.41,
+      "change": 15.75,
+      "changePercent": 0.305608053305806,
+      "marketTime": "2026-12-18T03:29:20.000Z"
     },
     "kosdaq": {
       "name": "코스닥",
       "unit": "",
       "digits": 2,
-      "price": 751.35,
-      "change": 7.889999999999986,
-      "changePercent": 1.061254136066498,
-      "marketTime": "2026-12-18T02:30:00.000Z"
+      "price": 751.97,
+      "change": 8.509999999999991,
+      "changePercent": 1.1446479972022692,
+      "marketTime": "2026-12-18T03:29:30.000Z"
     },
     "nasdaq": {
       "name": "나스닥",
