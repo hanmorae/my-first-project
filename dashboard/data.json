@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-25T17:40:30.981Z",
+  "updatedAt": "2026-12-25T22:46:51.886Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1342.14,
-      "change": 9.160000000000082,
-      "changePercent": 0.6871821032573693,
-      "marketTime": "2026-12-25T15:53:03.000Z"
+      "price": 1332.78,
+      "change": -0.20000000000004547,
+      "changePercent": -0.01500397605365763,
+      "marketTime": "2026-12-25T21:55:45.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
       "unit": "원",
       "digits": 2,
-      "price": 824.8,
-      "change": 3.9999999999998863,
-      "changePercent": 0.48732943469784185,
-      "marketTime": "2026-12-25T08:08:11.000Z"
+      "price": 821.0000000000001,
+      "change": 0.20000000000004547,
+      "changePercent": 0.024366471734898327,
+      "marketTime": "2026-12-25T22:23:10.000Z"
     },
     "kospi": {
       "name": "코스피",
