@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-28T06:07:17.101Z",
+  "updatedAt": "2026-12-28T16:35:03.204Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1336.23,
-      "change": 3.4500000000000455,
-      "changePercent": 0.2588574258317236,
-      "marketTime": "2026-12-28T06:07:14.000Z"
+      "price": 1337.87,
+      "change": 5.089999999999918,
+      "changePercent": 0.3819084920241839,
+      "marketTime": "2026-12-28T15:43:07.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
       "unit": "원",
       "digits": 2,
-      "price": 819.9999999999999,
-      "change": -1.0000000000002274,
-      "changePercent": -0.12180267965898019,
-      "marketTime": "2026-12-28T06:05:45.000Z"
+      "price": 820.5999999999999,
+      "change": -0.40000000000020464,
+      "changePercent": -0.048721071863605914,
+      "marketTime": "2026-12-28T16:10:44.000Z"
     },
     "kospi": {
       "name": "코스피",
       "unit": "",
       "digits": 2,
-      "price": 5141.09,
-      "change": -105.34000000000015,
-      "changePercent": -2.007841522711637,
-      "marketTime": "2026-12-28T05:47:10.000Z"
+      "price": 5139.09,
+      "change": -107.34000000000015,
+      "changePercent": -2.0459626831960045,
+      "marketTime": "2026-12-28T11:05:40.000Z"
     },
     "kosdaq": {
       "name": "코스닥",
       "unit": "",
       "digits": 2,
-      "price": 735.59,
-      "change": -1.6399999999999864,
-      "changePercent": -0.2224543222603511,
-      "marketTime": "2026-12-28T05:47:10.000Z"
+      "price": 737.7,
+      "change": 0.4700000000000273,
+      "changePercent": 0.0637521533307146,
+      "marketTime": "2026-12-28T11:05:40.000Z"
     },
     "nasdaq": {
       "name": "나스닥",
       "unit": "",
       "digits": 2,
-      "price": 25187.15,
-      "change": 158.15000000000146,
-      "changePercent": 0.6318670342402871,
-      "marketTime": "2026-12-24T19:15:59.000Z"
+      "price": 24985.326,
+      "change": -201.82400000000052,
+      "changePercent": -0.8012974870122286,
+      "marketTime": "2026-12-28T16:34:59.000Z"
     },
     "dow": {
       "name": "다우존스",
       "unit": "",
       "digits": 2,
-      "price": 50539.15,
-      "change": 432.65000000000146,
-      "changePercent": 0.8634608284354355,
-      "marketTime": "2026-12-24T18:50:51.000Z"
+      "price": 50461.06,
+      "change": -78.09000000000378,
+      "changePercent": -0.15451387686576404,
+      "marketTime": "2026-12-28T16:35:01.000Z"
     }
   }
 }
