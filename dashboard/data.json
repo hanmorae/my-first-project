@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-29T08:14:57.192Z",
+  "updatedAt": "2026-12-29T17:10:25.077Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1328.59,
-      "change": -9.6400000000001,
-      "changePercent": -0.7203544981057143,
-      "marketTime": "2026-12-29T08:14:48.000Z"
+      "price": 1332.76,
+      "change": -5.470000000000027,
+      "changePercent": -0.4087488697757506,
+      "marketTime": "2026-12-29T17:10:18.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
       "unit": "원",
       "digits": 2,
-      "price": 814.8999999999999,
-      "change": -5.400000000000091,
-      "changePercent": -0.6582957454589896,
-      "marketTime": "2026-12-29T08:10:43.000Z"
+      "price": 816.8,
+      "change": -3.5,
+      "changePercent": -0.4266731683530416,
+      "marketTime": "2026-12-29T17:05:45.000Z"
     },
     "kospi": {
       "name": "코스피",
@@ -26,7 +26,7 @@
       "price": 5238.44,
       "change": 99.34999999999945,
       "changePercent": 1.9332216404071432,
-      "marketTime": "2026-12-29T06:32:50.000Z"
+      "marketTime": "2026-12-29T11:05:40.000Z"
     },
     "kosdaq": {
       "name": "코스닥",
@@ -35,25 +35,25 @@
       "price": 761.8,
       "change": 24.09999999999991,
       "changePercent": 3.2669106682933315,
-      "marketTime": "2026-12-29T06:33:00.000Z"
+      "marketTime": "2026-12-29T11:05:40.000Z"
     },
     "nasdaq": {
       "name": "나스닥",
       "unit": "",
       "digits": 2,
-      "price": 25090.63,
-      "change": -96.52000000000044,
-      "changePercent": -0.38321128035526225,
-      "marketTime": "2026-12-28T22:15:59.000Z"
+      "price": 24973.596,
+      "change": -117.03399999999965,
+      "changePercent": -0.4664450434285613,
+      "marketTime": "2026-12-29T17:10:22.000Z"
     },
     "dow": {
       "name": "다우존스",
       "unit": "",
       "digits": 2,
-      "price": 50481.92,
-      "change": -57.2300000000032,
-      "changePercent": -0.11323894446187402,
-      "marketTime": "2026-12-28T21:36:55.000Z"
+      "price": 50405.22,
+      "change": -76.69999999999709,
+      "changePercent": -0.15193558406652738,
+      "marketTime": "2026-12-29T17:10:23.000Z"
     }
   }
 }
