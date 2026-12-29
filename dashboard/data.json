@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-29T17:10:25.077Z",
+  "updatedAt": "2026-12-29T23:28:49.822Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
       "unit": "원",
       "digits": 2,
-      "price": 1332.76,
-      "change": -5.470000000000027,
-      "changePercent": -0.4087488697757506,
-      "marketTime": "2026-12-29T17:10:18.000Z"
+      "price": 1330.8,
+      "change": -7.430000000000064,
+      "changePercent": -0.555210987647868,
+      "marketTime": "2026-12-29T23:28:47.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
       "unit": "원",
       "digits": 2,
-      "price": 816.8,
-      "change": -3.5,
-      "changePercent": -0.4266731683530416,
-      "marketTime": "2026-12-29T17:05:45.000Z"
+      "price": 815.4999999999999,
+      "change": -4.800000000000068,
+      "changePercent": -0.5851517737413224,
+      "marketTime": "2026-12-29T23:25:42.000Z"
     },
     "kospi": {
       "name": "코스피",
@@ -41,19 +41,19 @@
       "name": "나스닥",
       "unit": "",
       "digits": 2,
-      "price": 24973.596,
-      "change": -117.03399999999965,
-      "changePercent": -0.4664450434285613,
-      "marketTime": "2026-12-29T17:10:22.000Z"
+      "price": 24936.332,
+      "change": -154.2980000000025,
+      "changePercent": -0.6149626374467381,
+      "marketTime": "2026-12-29T22:15:59.000Z"
     },
     "dow": {
       "name": "다우존스",
       "unit": "",
       "digits": 2,
-      "price": 50405.22,
-      "change": -76.69999999999709,
-      "changePercent": -0.15193558406652738,
-      "marketTime": "2026-12-29T17:10:23.000Z"
+      "price": 50455.94,
+      "change": -25.979999999995925,
+      "changePercent": -0.05146396967467943,
+      "marketTime": "2026-12-29T21:37:02.000Z"
     }
   }
 }
