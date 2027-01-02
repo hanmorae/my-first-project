@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:29:47.691Z",
+  "updatedAt": "2027-01-02T05:56:15.541Z",
   "items": {
     "usdkrw": {
       "name": "원/달러",
@@ -8,7 +8,7 @@
       "price": 1326.8,
       "change": -3.5,
       "changePercent": -0.2630985491994287,
-      "marketTime": "2027-01-01T10:30:20.000Z"
+      "marketTime": "2027-01-02T03:30:32.000Z"
     },
     "jpykrw": {
       "name": "원/100엔",
